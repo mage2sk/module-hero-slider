@@ -6,6 +6,8 @@ By default the module injects the slider with identifier `homepage_hero` into th
 
 Product page: [kishansavaliya.com/magento-2-hero-slider.html](https://kishansavaliya.com/magento-2-hero-slider.html)
 
+Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed or customised, or need other Magento 2 work? [Hire me](https://kishansavaliya.com/hire-me).
+
 ## Features
 
 - Sliders ("Manage Sliders") with a unique identifier, an admin name, an active flag and a store-view assignment; a default slider "Home Page Hero" (`homepage_hero`, all store views) is created by a data patch.
@@ -194,7 +196,7 @@ The four `panth_hero_slider_*` tables, the `panth_heroslider/*` rows in `core_co
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-hero-slider.html](https://kishansavaliya.com/magento-2-hero-slider.html)
-- Contact form: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-hero-slider/issues)
 

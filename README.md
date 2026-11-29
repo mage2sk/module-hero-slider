@@ -30,7 +30,7 @@ Built by [Kishan Savaliya](https://kishansavaliya.com/about). Need it installed 
 |---|---|
 | Magento Open Source | 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8 (as published on the product page) |
 | Adobe Commerce | 2.4.4, 2.4.5, 2.4.6, 2.4.7, 2.4.8 (as published on the product page) |
-| PHP | 8.1, 8.2, 8.3, 8.4 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0` in `composer.json`) |
+| PHP | 8.1, 8.2, 8.3, 8.4, 8.5 (`~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0` in `composer.json`) |
 | Themes | Hyva and Luma |
 
 Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/module-backend` ^102.0, `magento/module-cms` ^104.0, `magento/module-config` ^101.2, `magento/module-media-storage` ^100.4, `magento/module-store` ^101.0, `magento/module-ui` ^101.0, `magento/module-widget` ^101.2.
@@ -38,7 +38,7 @@ Composer constraints on Magento packages: `magento/framework` ^103.0, `magento/m
 ## Requirements
 
 - Magento Open Source or Adobe Commerce 2.4.4 to 2.4.8.
-- PHP 8.1, 8.2, 8.3 or 8.4.
+- PHP 8.1, 8.2, 8.3, 8.4 or 8.5.
 - `mage2kishan/module-core` ^1.0.17 (`Panth_Core`); it provides the shared admin menu parent and the upload extension policy used by the image upload controller.
 - Splide.js 4.1.4 (MIT) is bundled in `view/frontend/web/splide/` together with its license and served from the store's static files; no CDN is contacted.
 - Magento cron must be running for the statistics pruning job.

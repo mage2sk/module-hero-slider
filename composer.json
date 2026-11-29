@@ -2,7 +2,7 @@
     "name": "mage2kishan/module-hero-slider",
     "description": "Hero / homepage carousel for Magento 2 (Hyva + Luma). Center-focused 3-up Splide.js slider with autoplay, per-slide button styling, and responsive desktop/mobile artwork. Ships its own copy of Splide 4.1.4 (MIT license included) - no CDN or theme dependency.",
     "type": "magento2-module",
-    "version": "1.1.6",
+    "version": "1.1.7",
     "license": "MIT",
     "keywords": [
         "magento2",
@@ -22,7 +22,7 @@
         }
     ],
     "require": {
-        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0",
+        "php": "~8.1.0||~8.2.0||~8.3.0||~8.4.0||~8.5.0",
         "magento/framework": "^103.0",
         "magento/module-backend": "^102.0",
         "magento/module-cms": "^104.0",

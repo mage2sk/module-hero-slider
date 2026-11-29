@@ -196,7 +196,7 @@ The four `panth_hero_slider_*` tables, the `panth_heroslider/*` rows in `core_co
 ## Support
 
 - Product page: [kishansavaliya.com/magento-2-hero-slider.html](https://kishansavaliya.com/magento-2-hero-slider.html)
-- Contact: [kishansavaliya.com/contact](https://kishansavaliya.com/contact)
+- Discord: [discord.gg/jkpZJfQGYP](https://discord.gg/jkpZJfQGYP)
 - Email: kishansavaliyakb@gmail.com
 - Bug reports: [GitHub issues](https://github.com/mage2sk/module-hero-slider/issues)
 
